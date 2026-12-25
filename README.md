@@ -1,21 +1,54 @@
 ![Mishaal Munshi, Computer Science student at Umm Al-Qura University](header.svg)
 
-I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I like building data structures by hand, so I know what happens inside them, and I also work with databases, computer graphics and assembly.
+I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I like building data structures by hand, so I know what happens inside them. I also work with databases, AWS, networks, computer graphics and assembly.
+
+## Experience and training
+
+- **WorldSkills Shanghai 2026, Cloud Computing:** reserve (backup) competitor. I trained on AWS for over a year and prepared for the whole competition. [What I built](https://github.com/mishaalm2/aws-cloud-training)
+- **KAUST Academy, Artificial Intelligence program:** finished the first part and moved on to Stage 2. It covered linear algebra, calculus, probability and statistics for machine learning, with Python. [Certificate](https://coursera.org/verify/specialization/G1JSPZUDNDI5)
 
 ## Start here
 
 | Project | What it is | Made with |
 |---|---|---|
 | [Linked lists](https://github.com/mishaalm2/java-linked-lists) | Singly, doubly and circular lists written from scratch | Java |
+| [Cloud training](https://github.com/mishaalm2/aws-cloud-training) | A serverless form and a web server with a database, explained with diagrams | AWS |
+| [Network labs](https://github.com/mishaalm2/cisco-packet-tracer-labs) | VLANs, DHCP and routing, plus a three-building bank network | Cisco Packet Tracer |
 | [Graphics algorithms](https://github.com/mishaalm2/cpp-graphics-algorithms) | Lines, circles, fills and transforms, mostly without a graphics library | C++ |
 | [SQL databases](https://github.com/mishaalm2/sql-practice-databases) | 13 MySQL scripts, including a 10-table restaurant system | MySQL |
+| [JavaFX apps](https://github.com/mishaalm2/javafx-mini-apps) | Desktop apps: smart lamp, traffic light, animation, login and student forms | JavaFX |
 | [Bank account](https://github.com/mishaalm2/java-bank-account) | One program improved step by step, from setters to custom exceptions | Java |
-| [JavaFX apps](https://github.com/mishaalm2/javafx-mini-apps) | Small desktop apps: smart lamp, login and student forms | JavaFX |
 | [Gold Mine](https://github.com/mishaalm2/gold-mine) | App that tracks gold by karat, weight and currency | SwiftUI |
+
+## Languages
+
+| Language | What I use it for |
+|---|---|
+| Java | Data structures, sorting, object-oriented programs, files, JavaFX apps, Spring Boot |
+| SQL | Designing databases, joins, constraints and queries in MySQL |
+| C++ | Computer graphics algorithms |
+| Python | AWS Lambda functions, maths for machine learning |
+| MIPS assembly | Registers, memory, loops and system calls |
+| Swift | Gold tracking app with SwiftUI |
+| HTML and CSS | Web forms and pages |
+
+## Tools
+
+- **Cloud:** EC2, Lambda, API Gateway, DynamoDB, Aurora, CloudWatch, Nginx, Cloudflare
+- **Networks:** Cisco Packet Tracer, VLANs, inter-VLAN routing, OSPF, DHCP, access lists
+- **Desktop apps:** JavaFX layouts, events and animation
+- **Everyday tools:** IntelliJ IDEA, Eclipse, CLion, MySQL Workbench, MARS, Git, GitHub
 
 ## Everything by topic
 
 - **Data structures and algorithms:** [linked lists](https://github.com/mishaalm2/java-linked-lists), [sorting](https://github.com/mishaalm2/java-sorting-algorithms), [hash map](https://github.com/mishaalm2/HashMap)
 - **Object-oriented Java:** [OOP practice](https://github.com/mishaalm2/java-oop-practice), [bank account](https://github.com/mishaalm2/java-bank-account), [stocks and companies](https://github.com/mishaalm2/java-stocks-and-companies)
 - **Java basics and files:** [fundamentals](https://github.com/mishaalm2/java-fundamentals), [console apps](https://github.com/mishaalm2/java-console-apps), [file input and output](https://github.com/mishaalm2/java-file-io)
+- **Cloud and networks:** [AWS training](https://github.com/mishaalm2/aws-cloud-training), [Packet Tracer labs](https://github.com/mishaalm2/cisco-packet-tracer-labs)
 - **Low level and graphics:** [MIPS assembly](https://github.com/mishaalm2/mips-assembly-basics), [graphics algorithms](https://github.com/mishaalm2/cpp-graphics-algorithms)
+
+## Team projects
+
+- **[SudokuFX](https://github.com/hubailmn/SudokuFX):** Sudoku game in JavaFX, team of three
+- **[Bank network](https://github.com/mishaalm2/cisco-packet-tracer-labs/tree/main/bank-network):** network for a bank with three buildings, team of five
+- **RainbowCrack study:** team report on how rainbow tables break password hashes, and how salting stops them
