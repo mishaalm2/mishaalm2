@@ -32,6 +32,7 @@ I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I lik
 
 ## Tech
 
+<p>
 <img alt="Java" src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white">
 <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-5A9E32?style=flat-square&logo=springboot&logoColor=white">
 <img alt="JavaFX" src="https://img.shields.io/badge/JavaFX-1B6AC6?style=flat-square">
@@ -47,6 +48,7 @@ I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I lik
 <img alt="Cisco Packet Tracer" src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white">
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
 
 ## Experience and training
 
