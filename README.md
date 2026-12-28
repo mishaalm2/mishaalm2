@@ -10,7 +10,8 @@ I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I lik
 
 ## Experience and training
 
-- **WorldSkills Shanghai 2026, Cloud Computing:** reserve (backup) competitor. I trained on AWS for over a year and prepared for the whole competition. [What I built](https://github.com/mishaalm2/aws-cloud-training)
+- **Saudia (Saudi Arabian Airlines):** cooperative trainee
+- **WorldSkills Shanghai 2026, Cloud Computing:** reserve (backup) competitor. I trained on AWS from December 2025 to September 2026 and prepared for the whole competition. [What I built](https://github.com/mishaalm2/aws-cloud-training)
 - **KAUST Academy, Artificial Intelligence program:** finished the first part and moved on to Stage 2. It covered linear algebra, calculus, probability and statistics for machine learning, with Python. [Certificate](https://coursera.org/verify/specialization/G1JSPZUDNDI5)
 
 ## Start here
@@ -29,25 +30,6 @@ I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I lik
 | **Dahaby** (private for now) | Web app with live gold prices, a gold wallet and a Zakat calculator | React, Node.js |
 | [Digital logic circuits](https://github.com/mishaalm2/digital-logic-circuits) | Lab door access control, with the equations and a live circuit | CircuitVerse |
 | [MIPS labs](https://github.com/mishaalm2/mips-assembly-basics) | 12 small programs: arithmetic, branches, loops, memory and arrays | MIPS assembly |
-
-## A piece of my code
-
-Removing the first item of a doubly linked list. No loop, so it takes the same time for any size.
-
-```java
-public E removeFirst() {
-    if (isEmpty()) return null;
-    DoublyNode<E> removedNode = header.getNext();
-
-    removedNode.getNext().setPrev(header);
-    header.setNext(removedNode.getNext());
-
-    size--;
-    return removedNode.getElement();
-}
-```
-
-From [DoublyLinkedList.java](https://github.com/mishaalm2/java-linked-lists/blob/main/all-list-types/DoublyLinkedList.java)
 
 ## Languages
 
