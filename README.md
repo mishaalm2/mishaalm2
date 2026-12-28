@@ -1,6 +1,6 @@
 ![Mishaal Munshi, Computer Science student at Umm Al-Qura University](header.svg)
 
-**[LinkedIn](https://www.linkedin.com/in/mishaal-munshi-31377b385)** | **[CircuitVerse](https://circuitverse.org/users/363219)** | **[AI certificate](https://coursera.org/verify/specialization/G1JSPZUDNDI5)** | **[All my repositories](https://github.com/mishaalm2?tab=repositories)**
+**[LinkedIn](https://www.linkedin.com/in/mishaal-munshi-31377b385)** | **[AI certificate](https://coursera.org/verify/specialization/G1JSPZUDNDI5)** | **[All my repositories](https://github.com/mishaalm2?tab=repositories)**
 
 I'm a Computer Science student from Saudi Arabia. Most of my code is Java. I like building data structures by hand, so I know what happens inside them. I also work with databases, AWS, networks, computer graphics and assembly.
 
